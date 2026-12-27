@@ -14,6 +14,7 @@ export default defineConfig({
   // as well as custom domains and local preview.
   base: "./",
   plugins: [react(), tailwindcss(), viteSingleFile()],
+  base: "/roket-meteor-bilangan-bulat/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
